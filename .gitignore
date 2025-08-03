@@ -1,0 +1,4 @@
+/.venv_yolo
+yolov5s.pt
+/yolov5
+/labelImg
